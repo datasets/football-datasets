@@ -40,6 +40,10 @@ jobs:
         CI_COMMIT_NAME: "Automated commit"
         CI_COMMIT_EMAIL: "actions@users.noreply.github.com"
 
+    - uses: datasets/datapressr/.github/actions/data-gate@main
+      with:
+        data-dir: datasets
+
     - name: Commit and Push changes
       run: |
         git diff --quiet && echo "No changes to commit" || (
