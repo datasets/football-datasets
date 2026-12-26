@@ -13,9 +13,9 @@ clear redemption arc.
 
 ## The meanest tournament ever played
 
-**Germany 2006.** More than five cards a match — 335 in total, 28 of them sending-offs. A
+**Germany 2006.** More than five cards a match — 354 in total, with 28 players sent off. A
 tournament so fractious that one round-of-16 tie alone produced four red cards. No World
-Cup before or since has come close to that rate. If you want a single benchmark for peak
+Cup from 1970 to 2022 comes close to that rate. If you want a single benchmark for peak
 nastiness, this is it.
 
 ## How the game got mean — then calmed down
@@ -23,7 +23,7 @@ nastiness, this is it.
 For three and a half decades the World Cup got steadily angrier. The bookings climbed
 through the 1990s, spiked at USA '94, and topped out in 2006.
 
-Then it cooled. **2014 fell back to under three cards a match**, and the last two editions
+Then it cooled. **2014 fell back to about three cards a match**, and the last two editions
 have settled around three and a half — a full two cards a game below the 2006 peak.
 
 What changed wasn't the players' tempers. It was the officiating: clearer thresholds,
@@ -49,4 +49,7 @@ history — read the companion piece:
 ## Source
 
 Built on the **Fjelstul World Cup Database**, which records every yellow and red card shown
-at the men's World Cup since they were introduced in 1970.
+at the men's World Cup from 1970, when they were introduced, to 2022.
+
+*Corrected on 26 December 2026: totals now count both yellows of players sent off for a second
+yellow (354 cards in 2006, not 335).*
