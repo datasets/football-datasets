@@ -12,7 +12,7 @@ Outputs (all written to datasets/worldcup/):
 """
 
 import csv
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 DATA = Path(__file__).parent.parent / "datasets" / "worldcup"
@@ -31,8 +31,7 @@ def generate_tournament_goals_summary():
         for row in csv.DictReader(f):
             if not is_mens(row):
                 continue
-            if row.get("replayed") == "1":
-                continue
+            # replayed ties (1934, 1938) count: the first match was played and its goals stand
             year = row["tournament_id"][3:]  # WC-1930 → 1930
             try:
                 goals = int(row["home_team_score"]) + int(row["away_team_score"])
@@ -123,7 +122,9 @@ def generate_tournament_appearances():
         for row in csv.DictReader(f):
             if not is_mens(row):
                 continue
-            appearances[row["team_name"]].add(row["tournament_id"])
+            # West Germany (1954-1990) is the same national team as Germany
+            team = "Germany" if row["team_name"] == "West Germany" else row["team_name"]
+            appearances[team].add(row["tournament_id"])
 
     rows = sorted(
         [{"team_name": t, "appearances": len(ids)} for t, ids in appearances.items()],
@@ -200,8 +201,25 @@ def generate_goal_timing_by_tournament_summary():
 
 # ── 6. discipline-by-tournament-summary.csv ──────────────────────────────────
 # Only covers tournaments present in bookings.csv (cards introduced in 1970).
-# total_cards = yellow_cards + straight_red_cards: a second yellow is already
-# counted as a yellow, so the resulting red is not an extra physical card.
+# total_cards = yellow_cards + straight_red_cards: the red that follows a second
+# yellow is not counted as an extra card.
+# bookings.csv has a single row for a player sent off for two yellows, so that
+# row stands for two yellow cards (2006: 326 rows + 19 = FIFA's 345 yellows).
+
+
+def yellow_counter():
+    """Return a function giving the number of yellow cards a bookings row stands for."""
+    with open(DATA / "bookings.csv") as f:
+        rows_per_player = Counter((r["match_id"], r["player_id"]) for r in csv.DictReader(f) if r["yellow_card"] == "1")
+
+    def yellows(row):
+        if row["yellow_card"] != "1":
+            return 0
+        alone = rows_per_player[(row["match_id"], row["player_id"])] == 1
+        return 2 if row["second_yellow_card"] == "1" and alone else 1
+
+    return yellows
+
 
 def generate_discipline_by_tournament_summary():
     matches = defaultdict(int)
@@ -210,6 +228,7 @@ def generate_discipline_by_tournament_summary():
             if is_mens(row):
                 matches[row["tournament_id"]] += 1
 
+    yellows = yellow_counter()
     stats = defaultdict(lambda: {"name": "", "yellow": 0, "second_yellow": 0, "straight_red": 0})
     with open(DATA / "bookings.csv") as f:
         for row in csv.DictReader(f):
@@ -217,7 +236,7 @@ def generate_discipline_by_tournament_summary():
                 continue
             t = stats[row["tournament_id"]]
             t["name"] = row["tournament_name"]
-            t["yellow"] += row["yellow_card"] == "1"
+            t["yellow"] += yellows(row)
             t["second_yellow"] += row["second_yellow_card"] == "1"
             if row["red_card"] == "1" and row["second_yellow_card"] != "1":
                 t["straight_red"] += 1
@@ -254,6 +273,7 @@ def generate_discipline_by_tournament_summary():
 # ── 7. dirtiest-matches-summary.csv ──────────────────────────────────────────
 
 def generate_dirtiest_matches_summary():
+    yellows = yellow_counter()
     matches = defaultdict(lambda: {
         "tournament_id": "", "match_name": "", "stage_name": "", "match_date": "",
         "yellow": 0, "second_yellow": 0, "straight_red": 0,
@@ -267,7 +287,7 @@ def generate_dirtiest_matches_summary():
             m["match_name"] = row["match_name"]
             m["stage_name"] = row["stage_name"]
             m["match_date"] = row["match_date"]
-            m["yellow"] += row["yellow_card"] == "1"
+            m["yellow"] += yellows(row)
             m["second_yellow"] += row["second_yellow_card"] == "1"
             if row["red_card"] == "1" and row["second_yellow_card"] != "1":
                 m["straight_red"] += 1

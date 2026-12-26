@@ -1,4 +1,4 @@
-Comprehensive data on every FIFA World Cup tournament — men's (1930–2022) and women's (1991–2019) — covering matches, goals, squads, bookings, penalty shootouts, awards, and more. Sourced from the [Fjelstul World Cup Database](https://github.com/jfjelstul/worldcup) by Joshua C. Fjelstul, Ph.D.
+Data on every men's World Cup from 1930 to 2022 and every women's World Cup from 1991 to 2019, covering matches, goals, squads, bookings, penalty shootouts, awards, and more. Sourced from the [Fjelstul World Cup Database](https://github.com/jfjelstul/worldcup) by Joshua C. Fjelstul, Ph.D.
 
 ## Dataset Overview
 
@@ -6,8 +6,9 @@ Comprehensive data on every FIFA World Cup tournament — men's (1930–2022) an
 
 **Coverage**
 
-- Men's: all 22 tournaments (1930–2022), 900+ matches, 3,600+ goals
+- Men's: all 22 tournaments (1930–2022), 964 matches, 2,720 goals
 - Women's: all 8 tournaments (1991–2019)
+- Not yet covered: the women's 2023 and men's 2026 tournaments, because the Fjelstul database does not include them. Records in this data are records up to 2022.
 
 **Updated** automatically whenever the upstream Fjelstul database is updated.
 
@@ -26,6 +27,13 @@ Alongside the 27 core Fjelstul tables, the package ships small **pre-aggregated 
 | `dirtiest-matches-summary` | The 15 most-carded matches in men's World Cup history |
 
 The goal-timing and discipline tables are derived directly from the `goals` and `bookings` resources; regenerating them needs only those source tables.
+
+## Corrections and counting
+
+- The Fjelstul tournaments table gives 17 July 1962 as the end of the 1962 World Cup. The final was on 17 June, as its own matches table says, and we correct it here.
+- `bookings` has one row for a player sent off for two yellow cards. The card summaries count that row as two yellows, which gives FIFA's total of 345 yellow cards for 2006.
+- Goals per game include the replayed matches of 1934 and 1938 as well as the replays.
+- `tournament-appearances` counts West Germany as Germany.
 
 ## License
 

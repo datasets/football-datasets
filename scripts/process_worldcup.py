@@ -36,6 +36,13 @@ TABLES = [
 ]
 
 
+# Errors in the upstream tables, corrected here: (table, wrong text, right text).
+# The 1962 final was on 17 June (matches.csv has it right), not 17 July.
+CORRECTIONS = [
+    ("tournaments", "1962-05-30,1962-07-17", "1962-05-30,1962-06-17"),
+]
+
+
 def main():
     out_dir = "datasets/worldcup"
     os.makedirs(out_dir, exist_ok=True)
@@ -44,9 +51,13 @@ def main():
         url = f"{BASE_URL}/{table}.csv"
         r = requests.get(url, timeout=30)
         r.raise_for_status()
+        text = r.text
+        for name, wrong, right in CORRECTIONS:
+            if name == table:
+                text = text.replace(wrong, right)
         path = os.path.join(out_dir, f"{table}.csv")
         with open(path, "w", encoding="utf-8", newline="") as f:
-            f.write(r.text)
+            f.write(text)
         lines = r.text.count("\n")
         print(f"  {table}: {lines} rows")
 

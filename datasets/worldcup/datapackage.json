@@ -1,7 +1,7 @@
 {
   "name": "fifa-world-cup",
   "title": "FIFA World Cup",
-  "description": "Comprehensive data on all men's FIFA World Cup tournaments (1930–2022) and women's FIFA World Cup tournaments (1991–2019), including matches, goals, squads, bookings, penalty kicks, substitutions, referees, managers, stadiums, group standings, awards, and more. Sourced from the Fjelstul World Cup Database.",
+  "description": "Every men's World Cup from 1930 to 2022 and women's World Cup from 1991 to 2019: matches, goals, squads, bookings, penalty shootouts, substitutions, referees, managers, stadiums, standings and awards. From the Fjelstul World Cup Database, which does not yet cover the women's 2023 or men's 2026 tournaments.",
   "licenses": [
     {
       "name": "CC-BY-SA-4.0",
@@ -388,7 +388,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per booking (yellow or red card). Includes player, team, minute, and card type.",
+      "description": "One row per booking (yellow or red card). Includes player, team, minute, and card type. A player sent off for two yellow cards has a single row, with second_yellow_card = 1, that stands for both yellows.",
       "schema": {
         "fields": [
           {
@@ -2067,7 +2067,7 @@
       "name": "tournament-appearances",
       "path": "tournament-appearances.csv",
       "title": "World Cup Appearances by Nation (Summary)",
-      "description": "Top 20 nations by number of men's World Cup tournaments appeared in (1930–2022).",
+      "description": "Top 20 nations by number of men's World Cup tournaments appeared in (1930–2022). Germany includes West Germany.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
@@ -2146,7 +2146,7 @@
       "name": "discipline-by-tournament-summary",
       "path": "discipline-by-tournament-summary.csv",
       "title": "Discipline by Tournament (Summary)",
-      "description": "Cards shown at each men's World Cup since cards were introduced at Mexico 1970 (1970–2022): yellow cards, second yellows, straight reds, total dismissals, and cards per match. Germany 2006 is the most-carded tournament on record at 5.23 cards per match.",
+      "description": "Cards shown at each men's World Cup since cards were introduced at Mexico 1970 (1970–2022): yellow cards, second yellows, straight reds, total dismissals, and cards per match. Germany 2006 is the most-carded tournament in the data at 5.53 cards per match.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
@@ -2203,7 +2203,7 @@
       "name": "dirtiest-matches-summary",
       "path": "dirtiest-matches-summary.csv",
       "title": "Most-Carded Matches (Summary)",
-      "description": "The 15 most-carded matches in men's World Cup history, ranked by total cards. Netherlands vs Argentina (2022 quarter-final) tops the list — the most-carded match the database records.",
+      "description": "The 15 matches with the most cards shown to players at men's World Cups from 1970 to 2022. Portugal vs Netherlands (2006), Cameroon vs Germany (2002) and Netherlands vs Argentina (2022) lead with 16 each. Cards shown to coaches are not counted.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
@@ -2360,7 +2360,7 @@
     {
       "name": "goals-per-game",
       "title": "Average Goals Per Game by Tournament",
-      "description": "Average number of goals per match at each men's World Cup (1930–2022). The 1954 Switzerland tournament peaks at 5.38 goals per game — the highest ever. The modern game has settled around 2.5–2.7.",
+      "description": "Average number of goals per match at each men's World Cup from 1930 to 2022. Switzerland 1954 had the most, 5.38. Since 1962 every tournament has had between 2.2 and 3.",
       "resourceName": "tournament-goals-summary",
       "specType": "plot",
       "spec": {
@@ -2424,7 +2424,7 @@
     {
       "name": "top-scorers",
       "title": "Top 15 All-Time World Cup Scorers",
-      "description": "Players with the most goals across all men's World Cup tournaments (1930–2022), excluding own goals. Miroslav Klose's record of 16 goals across four tournaments remains unmatched.",
+      "description": "Players with the most goals at men's World Cups from 1930 to 2022, excluding own goals. Miroslav Klose's 16 was the record until 2026, when Kylian Mbappé (now 22) and Lionel Messi (21) passed it; 2026 goals are not in this data.",
       "resourceName": "top-scorers-summary",
       "specType": "plot",
       "spec": {
@@ -2452,7 +2452,7 @@
     {
       "name": "tournament-appearances",
       "title": "World Cup Appearances by Nation (Top 20)",
-      "description": "Top 20 nations by number of men's World Cup tournaments participated in (1930–2022). Brazil is the only country to have appeared in all 22 tournaments.",
+      "description": "Top 20 nations by number of men's World Cups played, 1930 to 2022. Brazil is the only country to have played in all 22. Germany includes West Germany; other former states, such as Yugoslavia, are counted separately from their successors.",
       "resourceName": "tournament-appearances",
       "specType": "plot",
       "spec": {
@@ -2516,7 +2516,7 @@
     {
       "name": "cards-per-match",
       "title": "The Dirtiest World Cups",
-      "description": "Cards per match at each men's World Cup since cards were introduced in 1970. Discipline peaked at Germany 2006 (5.23 cards per match) and has eased since.",
+      "description": "Cards per match at each men's World Cup from 1970, when cards were introduced, to 2022. Germany 2006 had the most, 5.5 a match.",
       "resourceName": "discipline-by-tournament-summary",
       "specType": "plot",
       "spec": {
@@ -2552,7 +2552,7 @@
     {
       "name": "dirtiest-matches",
       "title": "The Most-Carded Matches in World Cup History",
-      "description": "The 15 men's World Cup matches with the most cards. Netherlands vs Argentina (2022) leads — the most-carded match in the database.",
+      "description": "The 15 men's World Cup matches from 1970 to 2022 with the most cards shown to players. Three share the lead with 16. Cards shown to coaches are not counted: with them, Netherlands vs Argentina (2022) had 18.",
       "resourceName": "dirtiest-matches-summary",
       "specType": "plot",
       "spec": {
