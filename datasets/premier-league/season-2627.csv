@@ -1,0 +1,161 @@
+Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HTHG,HTAG,HTR,Referee,HS,AS,HST,AST,HF,AF,HC,AC,HY,AY,HR,AR
+2026-08-21,Arsenal,Coventry,3,0,H,2,0,H,T Bramall,20,4,6,1,10,13,8,2,1,1,0,0
+2026-08-22,Hull,Man United,2,0,H,2,0,H,D England,8,21,4,5,10,9,1,6,2,1,0,0
+2026-08-22,Everton,Crystal Palace,2,0,H,1,0,H,P Tierney,16,11,5,4,5,15,4,0,0,1,0,0
+2026-08-22,Ipswich,Sunderland,2,1,H,1,1,D,F Hallam,10,11,3,4,12,14,3,5,0,3,0,0
+2026-08-22,Nott'm Forest,Leeds,0,1,A,0,0,D,R Jones,12,11,2,3,15,14,3,2,2,1,0,0
+2026-08-22,Brentford,Tottenham,3,0,H,2,0,H,M Oliver,26,9,8,4,17,14,7,3,1,1,0,0
+2026-08-23,Brighton,Aston Villa,4,0,H,4,0,H,P Bankes,21,6,6,0,12,11,5,2,2,3,0,1
+2026-08-23,Man City,Bournemouth,2,1,H,0,1,A,J Gillett,13,5,6,4,11,11,8,3,1,2,0,0
+2026-08-23,Newcastle,Liverpool,2,2,D,1,0,H,S Attwell,13,27,4,7,16,15,2,6,5,3,0,0
+2026-08-24,Fulham,Chelsea,2,3,A,1,2,A,J Brooks,14,18,6,6,12,7,6,4,2,3,0,0
+2026-08-28,Crystal Palace,Man City,1,4,A,0,1,A,A Madley,9,18,1,9,8,11,2,6,1,2,0,0
+2026-08-29,Liverpool,Nott'm Forest,2,2,D,0,1,A,S Barrott,13,12,4,3,13,10,3,5,4,2,0,0
+2026-08-29,Bournemouth,Everton,1,1,D,1,0,H,C Kavanagh,17,13,5,7,11,14,10,7,3,2,0,0
+2026-08-29,Coventry,Hull,0,1,A,0,0,D,J Smith,11,6,3,2,11,8,6,2,1,4,0,0
+2026-08-29,Tottenham,Newcastle,0,2,A,0,0,D,P Bankes,17,11,6,2,15,9,9,7,1,2,0,0
+2026-08-30,Chelsea,Brighton,4,3,H,3,1,H,M Oliver,17,15,6,6,6,12,4,7,1,3,0,0
+2026-08-30,Leeds,Brentford,1,1,D,0,1,A,T Harrington,12,22,2,5,5,13,5,6,0,4,0,0
+2026-08-30,Sunderland,Fulham,1,0,H,0,0,D,M Salisbury,12,11,4,0,10,15,3,4,0,2,0,0
+2026-08-30,Man United,Ipswich,5,2,H,1,1,D,C Pawson,33,9,11,5,7,12,8,4,1,3,0,0
+2026-08-31,Aston Villa,Arsenal,0,1,A,0,0,D,J Gillett,7,7,0,2,17,6,2,4,3,1,0,0
+2026-09-04,Ipswich,Liverpool,0,2,A,0,2,A,D England,14,10,5,7,6,13,4,3,1,3,0,0
+2026-09-05,Newcastle,Bournemouth,2,2,D,1,2,A,R Jones,8,17,2,5,19,17,4,3,2,3,0,0
+2026-09-05,Brentford,Sunderland,1,1,D,0,0,D,T Bramall,12,14,2,5,19,9,4,3,3,2,0,0
+2026-09-05,Brighton,Leeds,1,1,D,0,1,A,S Attwell,20,10,5,5,13,16,7,6,3,3,0,0
+2026-09-05,Fulham,Crystal Palace,2,3,A,2,1,H,S Barrott,25,10,6,5,6,7,7,1,0,0,0,0
+2026-09-05,Man City,Coventry,1,0,H,1,0,H,P Tierney,15,12,4,3,7,17,4,5,1,2,0,0
+2026-09-05,Nott'm Forest,Tottenham,0,0,D,0,0,D,C Pawson,12,11,2,0,22,14,2,10,2,2,0,0
+2026-09-05,Hull,Aston Villa,0,0,D,0,0,D,M Oliver,11,13,4,1,10,5,3,4,2,0,0,0
+2026-09-06,Everton,Man United,2,2,D,0,0,D,J Brooks,18,14,6,3,7,11,4,3,3,3,0,0
+2026-09-06,Arsenal,Chelsea,2,1,H,1,1,D,C Kavanagh,16,13,9,5,13,16,5,3,2,4,0,0
+2026-09-12,Aston Villa,Nott'm Forest,1,2,A,0,0,D,A Madley,7,22,5,7,11,16,6,1,2,5,0,0
+2026-09-12,Bournemouth,Brentford,2,2,D,1,1,D,J Gillett,20,8,10,2,10,13,2,1,5,1,0,0
+2026-09-12,Chelsea,Hull,2,2,D,1,2,A,F Hallam,12,14,7,5,7,12,10,4,1,5,0,0
+2026-09-12,Crystal Palace,Ipswich,2,3,A,1,2,A,C Kavanagh,11,12,4,6,6,16,6,3,1,3,1,0
+2026-09-12,Liverpool,Fulham,0,0,D,0,0,D,T Bramall,14,10,3,4,11,8,5,8,0,1,0,0
+2026-09-12,Tottenham,Everton,0,0,D,0,0,D,D England,14,12,2,3,14,8,5,6,0,2,0,0
+2026-09-12,Sunderland,Arsenal,0,2,A,0,0,D,J Brooks,12,11,3,5,18,11,4,2,6,2,1,0
+2026-09-13,Coventry,Brighton,0,5,A,0,1,A,T Harrington,14,22,6,7,9,15,5,3,0,0,1,0
+2026-09-13,Man United,Man City,0,1,A,0,0,D,M Oliver,16,6,3,2,17,10,6,7,1,2,0,1
+2026-09-14,Leeds,Newcastle,4,1,H,3,0,H,M Salisbury,15,7,6,5,8,13,5,5,1,2,0,0
+2026-09-18,Brentford,Chelsea,3,0,H,0,0,D,A Madley,13,12,6,2,10,7,4,12,2,0,0,0
+2026-09-19,Tottenham,Aston Villa,2,3,A,0,1,A,S Barrott,20,15,7,6,9,13,11,1,1,2,0,0
+2026-09-19,Brighton,Arsenal,3,0,H,2,0,H,D England,17,11,5,2,13,11,5,6,4,1,0,0
+2026-09-19,Everton,Ipswich,1,0,H,1,0,H,S Attwell,21,13,2,4,6,12,4,4,2,1,0,1
+2026-09-19,Newcastle,Hull,2,1,H,2,0,H,T Harrington,12,22,5,4,4,10,4,7,1,4,0,0
+2026-09-19,Nott'm Forest,Coventry,0,1,A,0,0,D,J Gillett,24,10,3,3,12,10,6,2,2,0,0,0
+2026-09-20,Bournemouth,Liverpool,0,1,A,0,0,D,M Oliver,9,12,2,3,11,13,3,3,1,2,0,0
+2026-09-20,Leeds,Crystal Palace,0,0,D,0,0,D,A Herczeg,13,12,2,4,10,12,4,3,2,3,0,0
+2026-09-20,Man City,Sunderland,5,3,H,3,2,H,R Jones,16,17,6,9,14,14,6,5,0,1,0,0
+2026-09-20,Fulham,Man United,1,1,D,0,0,D,P Bankes,12,29,6,6,9,5,3,13,3,0,0,0
+2026-10-10,Arsenal,Leeds,2,1,H,0,0,D,P Tierney,13,11,6,5,12,20,2,4,1,4,0,0
+2026-10-10,Aston Villa,Brentford,2,2,D,1,1,D,C Pawson,20,14,7,4,7,24,2,2,2,5,0,0
+2026-10-10,Chelsea,Bournemouth,5,1,H,2,0,H,S Barrott,10,9,6,4,7,15,1,7,0,4,0,0
+2026-10-10,Ipswich,Fulham,2,1,H,0,0,D,L Smith,11,13,5,5,8,10,2,5,2,4,0,0
+2026-10-10,Sunderland,Brighton,0,2,A,0,0,D,T Bramall,12,13,3,4,8,12,7,5,0,1,0,1
+2026-10-10,Man United,Tottenham,1,1,D,0,0,D,S Attwell,12,12,4,3,13,16,4,4,4,3,0,1
+2026-10-11,Crystal Palace,Nott'm Forest,3,1,H,2,1,H,P Bankes,13,24,7,6,11,10,5,8,2,2,0,0
+2026-10-11,Hull,Everton,2,2,D,0,0,D,M Salisbury,9,15,5,7,15,4,7,6,2,0,0,0
+2026-10-11,Liverpool,Man City,0,3,A,0,0,D,C Kavanagh,13,15,6,4,19,14,5,6,4,2,1,0
+2026-10-12,Coventry,Newcastle,4,1,H,1,0,H,J Brooks,9,19,6,6,3,10,2,6,1,1,0,0
+2026-10-17,Everton,Chelsea,0,2,A,0,0,D,P Tierney,6,18,5,7,8,15,5,7,3,4,0,0
+2026-10-17,Brentford,Liverpool,1,2,A,1,0,H,J Brooks,10,21,2,5,7,13,3,9,4,3,2,0
+2026-10-17,Fulham,Hull,1,0,H,1,0,H,C Kavanagh,18,5,6,0,13,11,10,2,2,2,1,0
+2026-10-17,Man City,Ipswich,3,2,H,2,1,H,F Hallam,19,8,6,3,8,16,2,3,1,2,0,0
+2026-10-17,Newcastle,Aston Villa,0,1,A,0,1,A,J Gillett,16,15,1,3,14,11,4,5,6,2,0,0
+2026-10-18,Bournemouth,Sunderland,2,0,H,1,0,H,C Pawson,29,3,6,0,16,7,5,3,3,2,0,1
+2026-10-18,Brighton,Crystal Palace,5,0,H,3,0,H,R Jones,17,5,9,1,13,11,8,5,2,1,0,0
+2026-10-18,Leeds,Man United,1,1,D,0,1,A,D England,12,13,5,3,16,5,2,3,2,2,0,0
+2026-10-18,Nott'm Forest,Arsenal,0,1,A,0,0,D,M Oliver,14,9,2,1,14,8,8,6,1,1,0,0
+2026-10-19,Tottenham,Coventry,3,1,H,1,0,H,A Madley,16,12,5,1,15,14,4,4,1,3,0,0
+2026-10-23,Ipswich,Nott'm Forest,1,1,D,1,1,D,T Bramall,7,17,3,5,9,11,0,5,1,1,0,0
+2026-10-24,Aston Villa,Man City,2,1,H,1,0,H,P Bankes,8,15,2,7,21,17,4,7,4,4,0,0
+2026-10-24,Arsenal,Everton,2,0,H,1,0,H,T Harrington,20,8,4,3,11,13,12,3,1,3,0,0
+2026-10-24,Coventry,Fulham,0,1,A,0,0,D,A Herczeg,13,12,2,3,9,11,4,6,0,2,0,0
+2026-10-24,Chelsea,Tottenham,0,2,A,0,0,D,C Kavanagh,7,15,4,4,14,14,4,6,4,3,1,0
+2026-10-25,Crystal Palace,Newcastle,0,2,A,0,0,D,P Tierney,17,10,4,2,12,10,7,4,3,3,0,0
+2026-10-25,Hull,Brentford,1,1,D,1,0,H,R Jones,12,14,2,6,10,9,5,6,0,1,0,0
+2026-10-25,Liverpool,Brighton,2,0,H,2,0,H,S Barrott,13,17,4,1,13,9,4,2,0,2,0,0
+2026-10-25,Man United,Bournemouth,0,3,A,0,2,A,J Gillett,17,10,5,4,13,17,5,4,4,1,0,0
+2026-10-25,Sunderland,Leeds,0,0,D,0,0,D,S Attwell,15,11,4,4,10,14,4,5,1,2,0,0
+2026-10-31,Chelsea,Man United,2,0,H,0,0,D,P Bankes,19,12,10,5,8,20,8,7,1,6,0,1
+2026-10-31,Bournemouth,Leeds,2,0,H,1,0,H,M Salisbury,11,10,5,1,12,15,4,4,2,2,0,0
+2026-10-31,Brentford,Nott'm Forest,2,0,H,1,0,H,D England,7,15,1,1,6,17,3,4,1,3,0,0
+2026-10-31,Coventry,Sunderland,3,1,H,2,0,H,S Hooper,12,17,4,2,16,9,4,4,2,2,0,1
+2026-10-31,Hull,Ipswich,2,2,D,0,1,A,T Kirk,9,15,3,3,13,12,6,3,3,3,0,0
+2026-10-31,Man City,Brighton,0,1,A,0,1,A,C Pawson,21,7,6,3,9,13,8,2,0,3,0,0
+2026-10-31,Tottenham,Crystal Palace,2,0,H,1,0,H,M Oliver,34,2,9,1,8,10,19,0,1,1,0,1
+2026-10-31,Aston Villa,Fulham,1,1,D,1,0,H,S Barrott,16,14,3,5,7,12,7,7,1,3,0,0
+2026-11-01,Liverpool,Arsenal,0,1,A,0,1,A,A Madley,17,10,0,3,18,10,7,4,4,4,0,0
+2026-11-02,Newcastle,Everton,0,1,A,0,0,D,J Brooks,17,16,2,5,13,9,4,5,4,2,1,0
+2026-11-06,Everton,Coventry,3,1,H,0,0,D,S Attwell,15,15,7,4,10,6,2,2,1,1,0,0
+2026-11-07,Leeds,Tottenham,1,0,H,0,0,D,J Brooks,16,7,4,4,11,16,6,4,1,2,0,0
+2026-11-07,Arsenal,Hull,1,0,H,0,0,D,F Hallam,21,7,10,2,6,15,7,4,2,3,0,0
+2026-11-07,Fulham,Newcastle,1,1,D,0,0,D,R Jones,11,9,5,5,9,13,3,3,0,5,0,0
+2026-11-07,Nott'm Forest,Man City,3,1,H,2,0,H,S Barrott,11,12,5,4,13,7,3,7,0,2,0,0
+2026-11-08,Brighton,Brentford,2,0,H,2,0,H,M Oliver,20,5,6,0,11,7,7,3,4,2,0,1
+2026-11-08,Crystal Palace,Liverpool,1,3,A,0,1,A,T Harrington,19,20,7,8,10,18,4,7,2,4,0,0
+2026-11-08,Ipswich,Bournemouth,1,2,A,0,1,A,S Hooper,10,15,2,4,6,20,2,7,2,3,0,0
+2026-11-08,Sunderland,Chelsea,1,0,H,1,0,H,J Gillett,9,10,2,4,17,8,2,2,5,4,0,0
+2026-11-08,Man United,Aston Villa,4,4,D,2,2,D,C Kavanagh,26,12,9,6,18,9,8,1,1,1,0,0
+2026-11-21,Man City,Fulham,1,1,D,0,1,A,T Bramall,15,5,3,4,8,11,8,6,1,3,0,0
+2026-11-21,Aston Villa,Sunderland,0,0,D,0,0,D,A Madley,19,7,7,1,15,20,7,2,2,2,0,0
+2026-11-21,Bournemouth,Nott'm Forest,2,0,H,2,0,H,A Herczeg,19,18,7,1,13,15,6,4,1,3,0,0
+2026-11-21,Chelsea,Leeds,1,4,A,1,1,D,M Oliver,14,21,3,8,6,16,3,2,1,3,0,0
+2026-11-21,Coventry,Crystal Palace,3,2,H,2,2,D,D England,11,14,7,5,12,14,4,6,1,2,0,0
+2026-11-21,Tottenham,Ipswich,2,0,H,1,0,H,R Jones,18,11,9,3,17,17,8,6,4,1,0,0
+2026-11-21,Newcastle,Arsenal,2,2,D,0,1,A,C Kavanagh,12,13,3,4,20,7,6,3,3,3,0,0
+2026-11-22,Hull,Brighton,2,0,H,0,0,D,P Bankes,11,15,5,8,7,17,3,4,2,4,0,1
+2026-11-22,Liverpool,Man United,4,0,H,2,0,H,S Barrott,28,10,11,3,15,7,15,5,1,0,0,1
+2026-11-23,Brentford,Everton,4,0,H,2,0,H,C Pawson,21,4,7,2,8,9,6,3,0,1,0,1
+2026-11-27,Nott'm Forest,Chelsea,3,2,H,1,0,H,A Madley,10,9,7,3,15,11,1,2,2,3,0,0
+2026-11-28,Leeds,Coventry,3,0,H,2,0,H,P Tierney,22,8,6,3,12,11,9,3,1,1,0,0
+2026-11-28,Man United,Brentford,0,4,A,0,2,A,R Jones,25,12,8,4,9,17,5,5,3,1,0,0
+2026-11-28,Ipswich,Aston Villa,2,2,D,1,2,A,M Salisbury,14,21,5,8,16,11,4,7,2,5,0,0
+2026-11-29,Everton,Liverpool,1,1,D,1,1,D,M Oliver,14,21,4,3,13,8,5,9,2,1,0,0
+2026-11-29,Brighton,Newcastle,0,1,A,0,1,A,S Hooper,26,6,8,2,16,12,3,5,3,4,0,0
+2026-11-29,Crystal Palace,Hull,2,3,A,0,1,A,J Gillett,9,11,4,5,9,11,5,5,1,4,0,0
+2026-11-29,Fulham,Bournemouth,1,2,A,1,1,D,S Attwell,8,11,3,6,15,13,3,2,2,5,0,1
+2026-11-29,Sunderland,Tottenham,0,2,A,0,1,A,P Bankes,7,10,1,4,10,13,1,5,2,2,1,0
+2026-11-29,Arsenal,Man City,2,2,D,1,1,D,J Brooks,13,15,5,5,18,14,6,3,4,4,0,0
+2026-12-01,Coventry,Ipswich,2,0,H,1,0,H,A Kitchen,21,13,8,2,8,13,4,7,0,2,0,0
+2026-12-02,Chelsea,Crystal Palace,2,1,H,0,0,D,T Kirk,24,9,10,2,4,12,12,1,1,4,0,0
+2026-12-02,Hull,Nott'm Forest,1,1,D,1,1,D,C Pawson,17,12,6,4,11,13,8,2,3,1,0,0
+2026-12-02,Liverpool,Sunderland,2,1,H,1,1,D,L Smith,27,10,7,2,6,8,10,2,1,1,0,0
+2026-12-02,Man City,Leeds,2,0,H,2,0,H,C Kavanagh,11,9,3,1,9,13,5,5,0,0,0,0
+2026-12-02,Aston Villa,Everton,2,1,H,0,1,A,T Bramall,14,14,4,3,9,9,9,6,3,4,0,0
+2026-12-02,Bournemouth,Brighton,0,0,D,0,0,D,T Harrington,13,15,4,3,13,19,1,7,1,2,0,0
+2026-12-02,Brentford,Arsenal,1,1,D,0,1,A,S Barrott,13,17,4,6,8,11,3,3,1,2,0,0
+2026-12-02,Newcastle,Man United,2,1,H,1,0,H,D England,12,13,5,3,15,11,4,3,3,3,0,0
+2026-12-03,Tottenham,Fulham,1,1,D,0,1,A,P Tierney,12,9,1,2,15,8,5,1,1,2,0,0
+2026-12-05,Chelsea,Liverpool,3,0,H,1,0,H,S Hooper,23,9,10,2,13,13,7,3,4,5,0,1
+2026-12-05,Aston Villa,Crystal Palace,3,3,D,0,3,A,S Attwell,22,5,7,4,9,12,12,0,1,5,0,0
+2026-12-05,Bournemouth,Hull,0,2,A,0,1,A,J Brooks,24,6,8,4,10,9,13,2,1,2,0,0
+2026-12-05,Leeds,Ipswich,2,1,H,1,0,H,J Smith,10,6,3,1,14,12,3,2,2,3,0,0
+2026-12-05,Man United,Coventry,3,1,H,3,0,H,A Madley,25,10,10,6,14,10,4,5,1,2,0,0
+2026-12-05,Nott'm Forest,Brighton,0,0,D,0,0,D,C Kavanagh,14,16,2,1,9,10,5,4,1,2,0,0
+2026-12-05,Brentford,Man City,1,1,D,0,1,A,J Gillett,14,17,4,7,19,15,7,4,1,1,0,0
+2026-12-06,Everton,Fulham,2,2,D,1,1,D,S Barrott,20,15,6,6,5,12,11,5,1,2,0,0
+2026-12-06,Newcastle,Sunderland,0,1,A,0,1,A,P Tierney,20,5,4,3,13,16,16,0,3,3,1,0
+2026-12-06,Tottenham,Arsenal,1,1,D,1,0,H,M Oliver,13,10,4,4,16,12,3,3,2,1,0,0
+2026-12-12,Fulham,Brentford,0,2,A,0,2,A,C Kavanagh,22,13,7,4,13,9,8,2,3,1,0,0
+2026-12-12,Ipswich,Newcastle,0,3,A,0,3,A,P Bankes,13,12,2,3,12,11,5,4,4,2,0,0
+2026-12-12,Liverpool,Leeds,0,0,D,0,0,D,S Attwell,18,12,7,1,17,8,9,3,2,1,0,0
+2026-12-12,Man City,Chelsea,3,3,D,0,1,A,S Barrott,15,7,6,3,14,9,13,5,2,4,0,0
+2026-12-13,Arsenal,Bournemouth,4,1,H,1,1,D,A Madley,13,18,8,3,6,12,5,6,0,1,0,0
+2026-12-13,Brighton,Everton,2,1,H,1,0,H,D England,18,13,6,3,12,9,1,6,2,2,0,0
+2026-12-13,Sunderland,Nott'm Forest,2,2,D,1,1,D,R Jones,13,13,3,5,12,19,3,2,2,3,0,0
+2026-12-13,Coventry,Aston Villa,0,6,A,0,2,A,J Gillett,14,17,0,8,11,10,4,6,2,2,0,0
+2026-12-13,Crystal Palace,Man United,2,1,H,1,0,H,S Hooper,9,25,4,8,10,11,0,10,2,1,0,0
+2026-12-14,Hull,Tottenham,2,0,H,2,0,H,T Harrington,11,21,5,6,14,9,5,12,4,3,0,0
+2026-12-19,Brentford,Newcastle,1,4,A,1,1,D,T Bramall,16,19,3,10,8,7,3,8,0,4,1,0
+2026-12-19,Bournemouth,Coventry,1,1,D,1,0,H,C Pawson,22,7,8,3,8,7,14,3,1,1,0,0
+2026-12-19,Leeds,Fulham,3,0,H,0,0,D,P Bankes,15,5,7,2,8,11,5,1,3,3,0,1
+2026-12-19,Man City,Hull,2,1,H,1,0,H,S Hooper,25,6,5,4,11,8,5,4,1,4,0,0
+2026-12-19,Liverpool,Tottenham,2,1,H,1,0,H,C Kavanagh,21,18,7,7,13,13,7,5,4,3,0,0
+2026-12-20,Brighton,Ipswich,4,0,H,1,0,H,A Herczeg,26,6,9,4,4,6,12,1,1,2,0,0
+2026-12-20,Nott'm Forest,Everton,2,1,H,1,0,H,S Barrott,18,8,5,3,15,12,4,3,2,3,0,0
+2026-12-20,Sunderland,Crystal Palace,2,2,D,0,2,A,A Madley,16,7,5,4,14,14,7,2,2,2,0,0
+2026-12-20,Arsenal,Man United,3,2,H,2,1,H,J Gillett,11,16,6,6,11,12,4,6,2,4,0,0
+2026-12-21,Chelsea,Aston Villa,0,2,A,0,2,A,J Brooks,19,8,5,3,12,24,8,0,2,5,0,1

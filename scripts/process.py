@@ -7,9 +7,9 @@ import requests
 import urllib.request
 
 from bs4 import BeautifulSoup
-from user_agent import generate_user_agent
 
 BASE_URL = 'https://www.football-data.co.uk/'
+HEADERS = {'User-Agent': 'datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)'}
 COLUMNS_ORDER = [
     "Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "FTR", 
     "HTHG", "HTAG", "HTR", "Referee", "HS", "AS", "HST", 
@@ -25,8 +25,8 @@ LEAGUES = [
 ]
 
 def fetch_league_links(league):
-    headers = {'User-Agent': generate_user_agent(device_type="desktop", os=('mac', 'linux'))}
-    response = requests.get(BASE_URL + league['path'], headers=headers, verify=False)  # Disable SSL verification
+    response = requests.get(BASE_URL + league['path'], headers=HEADERS, timeout=60)
+    response.raise_for_status()
     soup = BeautifulSoup(response.text, 'html.parser')
     file_links = soup.find_all('a', href=re.compile(r"mmz4281"))
     for link in file_links:
@@ -36,8 +36,7 @@ def fetch_league_links(league):
 def download_and_save_data(league):
     """Download data from league links and save in specified format."""
     for link in league['links']:
-        headers = {'User-Agent': generate_user_agent(device_type="desktop", os=('mac', 'linux'))}
-        req = urllib.request.Request(BASE_URL + link, headers=headers)
+        req = urllib.request.Request(BASE_URL + link, headers=HEADERS)
         with urllib.request.urlopen(req) as response:
             header = True
             raw_data = response.read()
