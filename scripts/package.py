@@ -37,32 +37,32 @@ resource_descriptor = {
 related_datasets = [
     {
         "title": "English Premier League",
-        "path": "/sports-data/english-premier-league",
-        "publisher": "sports-data",
+        "path": "/football/english-premier-league",
+        "publisher": "football",
         "formats": ["CSV", "JSON"]
     },
     {
         "title": "Spanish La Liga",
-        "path": "/sports-data/spanish-la-liga",
-        "publisher": "sports-data",
+        "path": "/football/spanish-la-liga",
+        "publisher": "football",
         "formats": ["CSV", "JSON"]
     },
     {
         "title": "German Bundesliga",
-        "path": "/sports-data/german-bundesliga",
-        "publisher": "sports-data",
+        "path": "/football/german-bundesliga",
+        "publisher": "football",
         "formats": ["CSV", "JSON"]
     },
     {
         "title": "Italian Serie A",
-        "path": "/sports-data/italian-serie-a",
-        "publisher": "sports-data",
+        "path": "/football/italian-serie-a",
+        "publisher": "football",
         "formats": ["CSV", "JSON"]
     },
     {
         "title": "French Ligue 1",
-        "path": "/sports-data/french-ligue-1",
-        "publisher": "sports-data",
+        "path": "/football/french-ligue-1",
+        "publisher": "football",
         "formats": ["CSV", "JSON"]
     }
 ]
