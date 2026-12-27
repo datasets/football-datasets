@@ -108,7 +108,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per match. Includes stage, group, date, teams, full-time and half-time scores, extra time, penalty shootout scores, and result.",
+      "description": "One row per match. Includes stage, group, date, teams, final score, extra time, penalty shootout scores, and result.",
       "schema": {
         "fields": [
           {
@@ -592,7 +592,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per substitution. Includes player on, player off, team, and minute.",
+      "description": "Two rows per substitution, one for the player going off and one for the player coming on, with team and minute. From 1970, when substitutions were introduced.",
       "schema": {
         "fields": [
           {
@@ -700,7 +700,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per player per tournament squad. Includes position, shirt number, and club.",
+      "description": "One row per player per tournament squad. Includes position and shirt number.",
       "schema": {
         "fields": [
           {
@@ -980,7 +980,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "Final standings per tournament (winner, runner-up, third place, etc.).",
+      "description": "Top four in each tournament, by final position.",
       "schema": {
         "fields": [
           {
@@ -1020,7 +1020,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per award per tournament. Covers Golden Boot, Golden Ball, Golden Glove, Best Young Player, and Fair Play Award.",
+      "description": "One row per award winner per tournament. Covers the Golden, Silver and Bronze Ball, the Golden, Silver and Bronze Boot, the Golden Glove and Best Young Player.",
       "schema": {
         "fields": [
           {
@@ -1636,7 +1636,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "One row per player per match. Includes position played, minutes on pitch, and starter flag.",
+      "description": "One row per player per match, from 1970 on. Includes position, shirt number, and whether the player started or came on as a substitute.",
       "schema": {
         "fields": [
           {
@@ -2360,7 +2360,7 @@
     {
       "name": "goals-per-game",
       "title": "Average Goals Per Game by Tournament",
-      "description": "Average number of goals per match at each men's World Cup from 1930 to 2022. Switzerland 1954 had the most, 5.38. Since 1962 every tournament has had between 2.2 and 3.",
+      "description": "Average number of goals per match at each men's World Cup from 1930 to 2022. Switzerland 1954 had the most, 5.38. From 1962 to 2022 every tournament had between 2.2 and 3.",
       "resourceName": "tournament-goals-summary",
       "specType": "plot",
       "spec": {
@@ -2452,7 +2452,7 @@
     {
       "name": "tournament-appearances",
       "title": "World Cup Appearances by Nation (Top 20)",
-      "description": "Top 20 nations by number of men's World Cups played, 1930 to 2022. Brazil is the only country to have played in all 22. Germany includes West Germany; other former states, such as Yugoslavia, are counted separately from their successors.",
+      "description": "Top 20 nations by number of men's World Cups played, 1930 to 2022. Cameroon, Czechoslovakia, Portugal and Scotland, not shown, also played in eight, like Paraguay. Brazil is the only country to have played in all 22. Germany includes West Germany; other former states, such as Yugoslavia, are counted separately from their successors.",
       "resourceName": "tournament-appearances",
       "specType": "plot",
       "spec": {
@@ -2580,7 +2580,7 @@
     {
       "name": "attendance-by-edition",
       "title": "Average Attendance per Edition (1930–2022)",
-      "description": "Average attendance per match at each men's World Cup. United States 1994 is still the record at 68,991 per match; the per-edition average has settled between ~42,000 and ~53,000 in the 64-match era.",
+      "description": "Average attendance per match at each men's World Cup. United States 1994 is still the record at 68,991 per match; from 1998 to 2022, with 64 matches each, the average was between about 42,000 and 54,000.",
       "resourceName": "attendance-by-edition",
       "specType": "plot",
       "spec": {
